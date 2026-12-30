@@ -1,5 +1,8 @@
 # Crypto Stats Backend
 
+> 📦 **Migrated from [@Tirthchoksi22](https://github.com/Tirthchoksi22/Coin-Backend-Project)**: this is my own project, moved here from my original GitHub account. I lost access to that account after losing its security credentials (2FA/recovery), so I've moved all my repositories to this new account, [@tirthchoksi72](https://github.com/tirthchoksi72). The full commit history is preserved, and you can compare it with the original repo.
+
+
 A Node.js service that collects cryptocurrency market data from the [CoinGecko API](https://www.coingecko.com/en/api) every 2 hours, stores it in MongoDB, and serves it through a small REST API.
 
 ## Features
